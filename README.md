@@ -6,7 +6,7 @@
 
 ## 🎥 Project Video
 
-▶️ **[Click here to watch the project video](https://drive.google.com/file/d/1hnwAaA14a8rO-_iERvm6Rn5d1OfS7lpn/view?usp=sharing)**
+▶️ **[Click here to watch the project video](https://drive.google.com/file/d/1x6qCoKS8_mW61g3zKlYKmOKZiBLbPva9/view?usp=sharing)**
 
 In this video I show my face and my Power BI screen, and I explain all 13 tasks step by step.
 
@@ -205,24 +205,15 @@ I applied a theme from Design → Themes and checked that the colours and fonts 
 
 ### Page 1: Dashboard
 
-
 ![Page 1](Output/page1.png)
-
-
 
 ### Page 2: Data Table
 
-
 ![Page 2](Output/page2.png)
-
-
 
 ### Power Query Steps
 
-
 ![Power Query](Output/powerquery.png)
-
-
 
 ---
 
@@ -254,7 +245,7 @@ I applied a theme from Design → Themes and checked that the colours and fonts 
 
 ## 📁 Project Structure
 
-```
+```text
 PR1_PowerBI/
 │
 ├── 📁 assets
@@ -326,6 +317,6 @@ This project was created for learning, based on the Power BI PR 1 assignment of 
 | **Pages** | 2 |
 | **Tasks** | 13 |
 | **Topics** | Power Query • KPI Cards • Bar Charts • Slicers • Filters • Theme • Cross-Filtering |
-| **Video** | [Watch on Google Drive](https://drive.google.com/file/d/1hnwAaA14a8rO-_iERvm6Rn5d1OfS7lpn/view?usp=sharing) |
+| **Video** | [Watch on Google Drive](https://drive.google.com/file/d/1x6qCoKS8_mW61g3zKlYKmOKZiBLbPva9/view?usp=sharing) |
 
 *Thank you for reviewing my project.*
